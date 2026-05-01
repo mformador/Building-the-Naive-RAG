@@ -1,0 +1,9 @@
+﻿.idea/
+VirtualEnvironment/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+qdrant_storage/
+.DS_Store
